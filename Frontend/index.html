@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estoque Loja</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="icon" href="colorpallete.png">    
+    <link rel="stylesheet" href="style.css">
+
+<body>
+    <div class="container">
+        <div class="box-main">
+            <div class="title-box">
+                <h1>cadastrar item</h1>
+            </div>
+            <form id="subform">
+                <label id="nome" class="label1">Nome:</label>
+                <input id="nome1" class="nome1">
+
+                <label id="qnt" class="label1">Quantidade:</label>
+                <input id="qnt1" class="qnt1">
+
+                <label id="Unidade" class="label1">Unidade:</label>
+                <select id="Unidade1" class="Unidade1">
+                    <option value="GL">GL</option>
+                    <option value="BD">BD</option>
+                    <option value="LT">LT</option>
+                </select>
+
+                <label id="codigo" class="label1">Codigo:</label>
+                <input id="codigo1" class="codigo1">
+
+                <label id="marca" class="label1">Marca:</label>
+                <select id="marca1" class="marca1">
+                    <option value="SHERWIN-WILLIAMS">SHERWIN-WILLIAMS</option>
+                    <option value="KILLING">KILLING</option>
+                    <option value="SUVINIL">SUVINIL</option>
+                    <option value="CIACOLLOR">CIACOLLOR</option>
+                    <option value="RENNER">RENNER</option>
+                    <option value="CORAL">CORAL</option>
+                    <option value="QUALYVINIL">QUALYVINIL</option>
+                </select>
+
+                <label id="categoria" class="label1">Catergoria:</label>
+                <select id="Catergoria1" class="Catergoria1">
+                    <option value="ACRILICO">ACRILICO</option>
+                    <option value="ESMALTE">ESMALTE</option>
+                    <option value="CIMENTO QUEIMADO">CIMENTO QUEIMADO</option>
+                    <option value="EPOXI B'AGUA">EPOXI B'AGUA</option>
+                    <option value="EPOXI B'SOLVENTE">EPOXI B'SOLVENTE</option>
+                </select>
+
+                <label id="acabamento" class="label1">Acabamento:</label>
+                <select id="acabamento1" class="acabamento1">
+                    <option value="FOSCO">Fosco</option>
+                    <option value="ACETINADO">Acetinado</option>
+                    <option value="ALTO BRILHO">Brilho</option>
+                    <option value="SEMI-BRILHO">Semi - Brilho</option>
+                </select>
+
+                <label id="referencia" class="label1">Referencia:</label>
+                <input id="referencia1" class="referencia1">
+
+                <label id="base" class="label1">Base:</label>
+                <select id="base1" class="base1">
+                    <option value="XY">XY</option>
+                    <option value="Z">Z</option>
+                    <option value="W">W</option>
+                    <option value="LY">LY</option>
+                    <option value="VY">VY</option>
+                    <option value="A2">A2</option>
+                    <option value="B2">B2</option>
+                    <option value="C2">C2</option>
+                    <option value="P">P</option>
+                    <option value="MF">MF</option>
+                    <option value="T">T</option>
+                </select>
+
+                <button id="sub" class="btn-sub" type="submit">CADASTRAR</button>
+            </form>
+        </div>
+
+        <div class="show-box" id="show-box"></div>
+    </div>
+</body>
+<script src="script.js"></script>
+</head>
